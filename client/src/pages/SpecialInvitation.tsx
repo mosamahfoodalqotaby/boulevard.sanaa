@@ -139,7 +139,7 @@ ${invitation.closingText}
     // Get all styles from the element
     const computedStyle = window.getComputedStyle(element);
     const backgroundColor = computedStyle.backgroundColor || 'rgb(42, 31, 21)';
-    const color = computedStyle.color || 'rgb(212, 165, 116)';
+    const color = computedStyle.color || 'rgb(90, 55, 17)';
 
     const html = `
       <!DOCTYPE html>

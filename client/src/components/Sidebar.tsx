@@ -66,7 +66,7 @@ export default function Sidebar() {
             <Phone className="text-[#d4a574] flex-shrink-0 mt-1" size={20} />
             <div className="text-sm">
               <p className="font-semibold text-[#d4a574]">الهاتف</p>
-              <p className="text-[#a08070] dir-ltr">+967 1 234 5678</p>
+              <p className="text-[#a08070] dir-ltr">+967784442228</p>
             </div>
           </div>
           <div className="flex items-start gap-3">

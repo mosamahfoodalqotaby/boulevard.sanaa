@@ -7,7 +7,7 @@ export default function About() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-[#2a1f15] via-[#3d2e24] to-[#2a1f15]">
       <Sidebar />
-      <WhatsAppButton phoneNumber="967123456789" message="مرحبا بك في بوليفارد صنعاء! كيف يمكنني مساعدتك؟" />
+      <WhatsAppButton phoneNumber="967784442228" message="مرحبا بك في بوليفارد صنعاء! كيف يمكنني مساعدتك؟" />
 
       <main className="md:ml-64 pb-24">
         {/* Header */}
